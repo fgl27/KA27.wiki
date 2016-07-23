@@ -1,0 +1,194 @@
+Kernel Adiutor Mod by BHB27
+To better support my kernel I make my on Kernel Adiutor this is to fully work only on [BHB27-kernel](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526)
+
+===================
+KernelAdiutor-0.9.9.4.+14
+====================
+* Jul/09/2016.
+* Recovery: remove CWM option, there is no need to choose a recovery it will use always TWRP
+* Profiles: Fix expose profiles.json and backups to the user on stock ROM (there is a minor recomendation check XDA post)
+* General app improves.
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page85#post67677364)
+
+===================
+KernelAdiutor-0.9.9.4.+13
+====================
+* Jul/04/2016.
+* Looks: Make all blue butons imagens red and add a wipe image.
+* CPUHotplugFragment: alphabetized order.
+* Settings: Move Per app toast to the top easy to find.
+* General app functions improves.
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page82#post67606241)
+
+===================
+KernelAdiutor-0.9.9.4.+12
+====================
+* Jun/25/2016.
+* Profiles: expose profiles.json and per_app.json to the user It is know on KernelAdiutor folder inder internal memory
+* Backups: expose Kernel and Recovery backups to the user, It is know on KernelAdiutor folder inder internal memory
+* Per_App: Fix Per app load, last version the featuring was broke
+* Profiles: Fix profile section selection to display only Kernel section
+* Profiles: Add a information card
+* StartUpCommands: Add a StartUpCommands section, Port it from Yoinx
+* Looks: Remove missing pink button from Init.d
+* Looks: General strings improve
+* App improves, add the latest changes of Yoinx KA to prevent NullPointerExeception + general functions improves.
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page82#post67483799)
+
+===================
+KernelAdiutor-0.9.9.4.+11
+====================
+* Jun/21/2016.
+* Looks: Set the main app color to RED
+* Looks: New app icon
+* App improves, add the latest changes of Yoinx KA to prevent NullPointerExeception + general functions improves.
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page80#post67426689)
+
+===================
+KernelAdiutor-0.9.9.4.+10
+====================
+* Jun/18/2016.
+* Looks: Improve overall look of the app, setting titles to bold, adding missing titles, description and extra description were it was need.
+* Looks: Update colors make the main app color a little more dark, improve status bar color mach, change the Download button from a "odd" Pink to the main color of the app.
+* Translations, improve overall EN-US titles, description and toggles values.
+* Translations, improve PT-BR translation, part 1 of probably 3 (Improve on this version: CPU, CPUVoltage, Hotplug, Screen, Wake, and some general)
+* Misc: Included Android logger toggle
+* Battery: Battery Charging Mode add string to translate None and weak mode to proper display what the kernel meens on english and PT-BR.
+* Wake: Improve DT2W and S2W toggle
+* App improves, add the latest changes of Yoinx KA fix's to prevent NullPointerExeception + general functions improves.
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page79#post67381902)
+
+===================
+KernelAdiutor-0.9.9.4.+9
+====================
+* Jun/15/2016.
+* Edid Per App Monitor Accessibility strig to display BHB27-Kernel Adiutor
+* Included the latest update from yoinx KA
+* CPU_VOLTAGE: Show difference between current and kernel stock voltage
+* General app improves and minor bugs fix.
+
+===================
+KernelAdiutor-0.9.9.4.+8
+====================
+* Jun/08/2016.
+* Fix Misc/Vibration Strenght
+* Improve Gaming Mode
+
+===================
+KernelAdiutor-0.9.9.4.+7
+====================
+* May/29/2016.
+* Alphabetize the CPU/GPU Governors, IO schedulers, TCP congestions and Collor profile.
+* Optimize the app.
+* Profiles: Show profile name in toast message.
+
+===================
+KernelAdiutor-0.9.9.4.+6
+====================
+* **Do not use this on BHB27 Kernel V128 or lower, today only Lollipop have version 129.**
+* 04/04/2016
+* Wake: prevent the app to show T2W on quark stock kernel
+* Wake: improve S2W notes...
+* Battery: Add Charging Mode(none, normal and Turbo), Charging Current and Battery health.
+
+===================
+KernelAdiutor-0.9.9.4.+5
+====================
+* **Do not use this on BHB27 Kernel V128 or lower, today only Lollipop have version 129.**
+* 03/25/2016
+* Wake: Auto enable S2W when DT2W is enable, included a function to prevent from disable S2W if DT2W is enable (if the user enable DT2W only it will conflict with hardware keys, to prevent that is need always to have S2W with DT2W)
+* Wake: S2W Change the selection to enabled or disabled only, this way S2W will sork to any direction that the user try to swipe.
+* Wake: DT2W and S2W summary add some notes.
+**The below ported from yoinx KA**
+* Wake: Rework wake section to support new wake functions.
+* Wake: Add DT2W X and Y Feather values
+* Wake: Add Sweep2Wake Timeout
+* Wake: Add support for yoinx DT2W Time between touches tunable
+* Sound: Add support for headphone left/right values
+
+===================
+KernelAdiutor-0.9.9.4.+4
+====================
+
+* Improve Multi OS support
+* Screen: Display the current screen profile
+* ScreenProfiles: Remove profile with duplicate values
+* Misc: Add BCL Hotplug enable/disable support (This need kernel support on LL kernel has it, on future update I will add to MM kernel)
+
+===================
+KernelAdiutor-0.9.9.4.+03
+====================
+
+* Fix app not open on Marshmallow
+
+===================
+KernelAdiutor-0.9.9.4.+02
+====================
+
+* Major overhaul on the features
+* All the changes port from Team-Singularity Kernel Adiutor made by **yoinx** developer
+* Change the app name to BHB27 Kernel Adiutor to prevent play from update it
+* **Background Pic** Set BHB27 header background (BTW this can be change by the user)
+* **Permissions** Request Storage for android MM
+* **CPU** improves to Input Boost Frequency
+* **Hotplugs** Enhance User Experience, When enabling a hotplug it will disable all others, plus other general improves
+* **Hotplugs** Rename MSM MPdecision Hotplug to original name Bricked Hotplug  
+* **Hotplugs** Bricked Hotplug Add support for more bricked tunables
+* **GPU** Enable gaming boost
+* **Screen** Add  Color Control Profiles
+* **Screen**  Add a lot of colors profiles
+* **Sound** Add Headset High Performance mode
+* **Sound** Add Speaker Driver Leakege
+* **Sound** clean up
+* **Battery** Rename to Power and Battery
+* **Power and Battery** Add Krait-C States. 
+* **I/O**  Add support for rotational Storage
+* **I/O**  Add switch for IO stats
+* **I/O**  Add random toggle
+* **I/O**  Add RQ affinity
+* **KSM** Move KSM toggle above the info/stat
+* **KSM** KSM improves
+* **VM** Rewrite VM section (included new features)
+* **VM** Add Laptop Mode
+* **VM** Add min Free Kilobytes
+* **VM** Add Extra Free Kilobytes
+* **Misc** Reorganize section
+* **Misc** Add SELinux toggle
+* **Misc** BCL: Add toggle to enable disable the workque (*BCL Battery Current Limit Drive)
+* **Misc** Enable ADB Over WiFI 
+* **Plug-ins** remove it (SELinux is now in the Misc, there is no other plug-in)
+* **Downloads** Fix to work on MM and this new version of KA
+* **Profiles** PerApp profiles: Automatic application of profiles based on foreground app
+* **Settings** PerApp: Add an option to display a toast when applying a profile
+* **About Us** included modification for BHB27-Kernel and version number
+* **Annoyances** Remove rate app and donate popup.
+
+
+
+===================
+KernelAdiutor-0.9.9.4.+01
+====================
+
+* Included all the changes from main version of Kernel Adiutor 0.9.9.4
+* Dark mode add better looking dark colors
+
+===================
+KernelAdiutor-0.9.9.3.+03
+====================
+
+* Minor improve to wake gesture to prevent some bugs
+
+===================
+KernelAdiutor-0.9.9.3.+02
+====================
+
+* Fix cpu input boost freq
+* Add wake gesture vibrator strength
+
+===================
+KernelAdiutor-0.9.9.3.+01
+====================
+
+* intelliplug: profile_summary Fix the parentheses indicates the amount of cores
+* misc: Fix Broken Fsync Toggle
+* Fix wake features that cause bug, remove T2W and sleep option
