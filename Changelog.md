@@ -1,5 +1,8 @@
-Kernel Adiutor Mod by BHB27
-To better support my kernel I make my on Kernel Adiutor this is to fully work only on [BHB27-kernel](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526)
+# Kernel Adiutor Mod by BHB27
+
+Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/KernelAdiutor) Used to better support my kernel [XDA thread](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526)
+
+[Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
 ===================
 KernelAdiutor-0.9.9.4.+14
@@ -192,3 +195,5 @@ KernelAdiutor-0.9.9.3.+01
 * intelliplug: profile_summary Fix the parentheses indicates the amount of cores
 * misc: Fix Broken Fsync Toggle
 * Fix wake features that cause bug, remove T2W and sleep option
+
+![logo](https://dl.dropboxusercontent.com/u/281742759/kernel/bk.png)
