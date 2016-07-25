@@ -5,6 +5,18 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
 ===================
+KernelAdiutor-0.9.9.4.+15
+====================
+* Jul/24/2016.
+* General: Remove the need to open the app and reboot before use.
+* Thermal: Add tunable to binary thermal-engine made it work side by side with intellithermal
+* GPU: Add GPU_tunables base on the GPU_GOV featurings
+* Wake: change all wakes to switches
+* Remove unneeded section, function and strings optimized the app
+* Update About section add links to my thread
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page87#post67891160)
+
+===================
 KernelAdiutor-0.9.9.4.+14
 ====================
 * Jul/09/2016.
