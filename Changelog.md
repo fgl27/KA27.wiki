@@ -5,6 +5,14 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
 ===================
+KernelAdiutor-0.9.9.4.+16
+====================
+* Jul/24/2016.
+* Battery: Improve battery section
+* Switches Improve code to prevent any Switch change from not be detected (must solve any remaining DT2W S2W problem)
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page87#post67891160)
+
+===================
 KernelAdiutor-0.9.9.4.+15
 ====================
 * Jul/24/2016.
