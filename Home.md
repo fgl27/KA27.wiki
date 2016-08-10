@@ -4,6 +4,8 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)
 
+[Download](https://www.androidfilehost.com/?w=files&flid=48767)
+
 ![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
 ![logo](https://dl.dropboxusercontent.com/u/281742759/kernel/bk.png)
