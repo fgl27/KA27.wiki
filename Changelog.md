@@ -9,8 +9,9 @@ KernelAdiutor-0.9.9.4.+19
 ====================
 * Ago/14/2016.
 * LMK: add vmpressure_file_min Add new profiles and Rework LMK section made it much easier to understand
-* CPU: bound cpu usage 0 to 100 prevent wrong percentage over 100%
+* CPU: Improves to cpu usage, bound cpu usage 0 to 100 prevent wrong percentage over 100%
 * Update dependency.
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page94#post68178664) 
 
 ===================
 KernelAdiutor-0.9.9.4.+18
