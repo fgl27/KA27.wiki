@@ -5,6 +5,13 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
 ===================
+KernelAdiutor-0.9.9.4.+20
+====================
+* Ago/20/2016.
+* Wake: dt2w/s2w back to list item selection (list never fail and the switch are failing)
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page95#post68284853) 
+
+===================
 KernelAdiutor-0.9.9.4.+19
 ====================
 * Ago/14/2016.
