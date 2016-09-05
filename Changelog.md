@@ -5,6 +5,15 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
 ===================
+KernelAdiutor-0.9.9.4.+21
+====================
+* Set/05/2016.
+* Settings: Add and set to default "Apply on boot Delay" 0 sec (zero seconds)
+* Wake: remove all workaround for quark, wake is fixed on the kernel, re add all possible directions options for S2W and S2S
+* General app performance improves
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page99#post68546587) 
+
+===================
 KernelAdiutor-0.9.9.4.+20
 ====================
 * Ago/20/2016.
