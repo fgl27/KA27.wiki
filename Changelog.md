@@ -5,6 +5,14 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
 ===================
+KernelAdiutor-0.9.9.4.+22
+====================
+* Set/09/2016.
+* Settings: Fix "Apply on boot Delay" 0 sec (zero seconds) option
+* Settings: Add Get Prop to debugging option
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page101#post68606392) 
+
+===================
 KernelAdiutor-0.9.9.4.+21
 ====================
 * Set/05/2016.
