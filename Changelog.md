@@ -4,6 +4,17 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+23
+====================
+* Set/18/2016.
+* Hotplugs: General Updates
+* CPU: Added State Notifier
+* CPU: Fix wrong freq after reboot (only happens some times)
+* Settings: Improve logs
+* CPU: Add Per core control 
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page105#post68754341) 
+
+
 ===================
 KernelAdiutor-0.9.9.4.+22
 ====================
