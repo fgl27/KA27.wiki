@@ -4,6 +4,14 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+24
+====================
+* Set/22/2016.
+* CPU: State notifier add debug tunable 
+* Buildprop: Fix editor
+* Battery: Improve refresh of battery states (current, charge type and Healt) they will live refresh now.
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page107#post68813386) 
+
 KernelAdiutor-0.9.9.4.+23
 ====================
 * Set/18/2016.
@@ -13,7 +21,6 @@ KernelAdiutor-0.9.9.4.+23
 * Settings: Improve logs
 * CPU: Add Per core control 
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page105#post68754341) 
-
 
 ===================
 KernelAdiutor-0.9.9.4.+22
