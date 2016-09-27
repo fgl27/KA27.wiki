@@ -4,6 +4,17 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+25
+====================
+* Set/27/2016
+* Logs: move settings debugging to they on section logs 
+* Logs: Add radio and events logs
+* Logs: Add One Click All Logs to a ZIP
+* Logs: Add Grep a Log, search tool to search in a log
+* Looks: General app look improve, Fix incompatible dialogs with app theme
+* General: General Improves and minor bugs fix's + Clean up unneeded code from the app
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page108#post68888614) 
+
 KernelAdiutor-0.9.9.4.+24
 ====================
 * Set/22/2016.
