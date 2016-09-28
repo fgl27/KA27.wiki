@@ -7,7 +7,8 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 KernelAdiutor-0.9.9.4.+25
 ====================
 * Set/27/2016
-* Logs: move settings debugging to they on section logs 
+* Logs: move settings debugging to they on section logs
+* Logs: Save all files in sdcard/KA_Logs make easy manage logs files (deleted copy find all in the same place)
 * Logs: Add radio and events logs
 * Logs: Add One Click All Logs to a ZIP
 * Logs: Add Grep a Log, search tool to search in a log
