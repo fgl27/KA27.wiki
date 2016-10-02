@@ -4,6 +4,20 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+
+KernelAdiutor-0.9.9.4.+26
+====================
+* Oct/02/2016
+* String: Improve descriptions
+* Logs: Improve visual of grep logs output 
+* Logs: Fix zip a log empty logcat when logcat is too long 
+* CPU: Per core governor control 
+* CPU: Make shore the frequency or Governor chose is always accepted
+* Bootservice: Make shore the frequency or Governor change is apply on boot
+* Boot: Disable apply on boot notification as default 
+* Build.prop Editor: Disable it on stock ROM, this is dependent on toybox and stock toybox doesn't have the tools, there is others apps for this, may fix in the future
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page111#post68957326) 
+
 KernelAdiutor-0.9.9.4.+25
 ====================
 * Set/27/2016
