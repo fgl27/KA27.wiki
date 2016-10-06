@@ -10,6 +10,7 @@ KernelAdiutor-0.9.9.4.+27
 * Frequency table: A lot of improves Add per core display
 * Build Libs update
 * Prepare for N solve app start on N (need to test on more N ROM to make shore they are not available to day)
+* General improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page114#post69008025) 
 
 KernelAdiutor-0.9.9.4.+26
