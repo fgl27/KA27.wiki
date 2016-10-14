@@ -10,7 +10,7 @@ KernelAdiutor-0.9.9.4.+28
 * Fix Download section looks
 * Update build libraries
 * Logs: Improve .zip all logs prevent zero size logcat for good.
-* Logs: Allow all special character minus this tree **" ' - **
+* Logs: Allow all special character minus this tree ** " ' - **
 * General improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page114#post69008025)
 
