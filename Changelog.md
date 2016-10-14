@@ -4,6 +4,16 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+28
+====================
+* Oct/14/2016
+* Fix Download section looks
+* Update build libraries
+* Logs: Improve .zip all logs prevent zero size logcat for good.
+* Logs: Allow all special character minus this tree **" ' - **
+* General improves
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page114#post69008025)
+
 KernelAdiutor-0.9.9.4.+27
 ====================
 * Oct/06/2016
