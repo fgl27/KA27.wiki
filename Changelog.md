@@ -4,6 +4,13 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+29
+====================
+* Oct/20/2016
+* Sound: don't allow negative gain values, the kernel is not ready to it
+* Frequency Table: add a % next to system up-time and deep sleep
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page120#post69211845)
+
 KernelAdiutor-0.9.9.4.+28
 ====================
 * Oct/14/2016
