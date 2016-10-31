@@ -4,7 +4,7 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
-KernelAdiutor-0.9.9.4.+29
+KernelAdiutor-0.9.9.4.+30
 ====================
 * Oct/31/2016
 * Screen Color profiles Add Pedro Professional Calibration for Maxx screen 
