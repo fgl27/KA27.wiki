@@ -6,6 +6,13 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 KernelAdiutor-0.9.9.4.+29
 ====================
+* Oct/31/2016
+* Screen Color profiles Add Pedro Professional Calibration for Maxx screen 
+* Improves Log zip
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page125#post69396805)
+
+KernelAdiutor-0.9.9.4.+29
+====================
 * Oct/19/2016
 * Sound: don't allow negative gain values, the kernel is not ready to it
 * Frequency Table: add a % next to system up-time and deep sleep
