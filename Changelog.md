@@ -11,7 +11,7 @@ KernelAdiutor-0.9.9.4.+31
 * Profile: remove CM tile doesn't seems to work anymore with latest CM
 * Backups change folder name to KA_Backups 
 * Improve looks of toast messages
-* CPU: Prevent app freeze when setting max freq and show error message if unable to set chosen max freq (In most case chosen freq is higher the allow freq by the thermal driver in that moment)
+* CPU: Prevent app freeze when setting max freq and show error message if unable to set chosen max freq (In most case chosen freq is higher the allow max freq by the thermal driver in that moment)
 * Logs: improve general looks
 * Fix app crash in a odd situation (only happened when use one of the switch in CPU section (per core or state notifier) and after open another app section then try to leave the app it crash) hard to reproduce and hard to fix :sweat:
 * Logs: Add Kernel Status/config to copy current kernel status and config to a .txt can really helps solving bugs that are specific to a kernel change.
