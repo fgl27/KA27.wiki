@@ -4,6 +4,19 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+31
+====================
+* Nov/07/2016
+* Fully Update the app for nougat
+* Profile: remove CM tile doesn't seems to work anymore with latest CM
+* Backups change folder name to KA_Backups 
+* Improve looks of toast messages
+* CPU: Prevent app freeze when setting max freq and show error message if unable to set chosen max freq (In most case chosen freq is higher the allow freq by the thermal driver in that moment)
+* Logs: improve general looks
+* Fix app crash in a odd situation (only happened when use one of the switch in CPU section (per core or state notifier) and after open another app section then try to leave the app it crash) hard to reproduce and hard to fix :sweat:
+* Logs: Add Kernel Status/config to copy current kernel status and config to a .txt can really helps solving bugs that are specific to a kernel change.
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page127#post69504751)
+
 KernelAdiutor-0.9.9.4.+30
 ====================
 * Oct/31/2016
