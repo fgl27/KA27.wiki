@@ -11,7 +11,7 @@ KernelAdiutor-0.9.9.4.+32
 * CPU rework per app function to avoid app freezing when changing the options
 * CPU Prevent error and app crash by not allowing min freq bigger then max and vice versa
 * Improve ROOT function and fix possible error and app crash
-* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page127#post69504751)
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page128#post69820737)
 
 KernelAdiutor-0.9.9.4.+31
 ====================
