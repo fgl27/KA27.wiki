@@ -4,6 +4,15 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+32
+====================
+* Nov/27/2016
+* Fully Update the app for nougat
+* CPU rework per app function to avoid app freezing when changing the options
+* CPU Prevent error and app crash by not allowing min freq bigger then max and vice versa
+* Improve ROOT function and fix possible error and app crash
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page127#post69504751)
+
 KernelAdiutor-0.9.9.4.+31
 ====================
 * Nov/07/2016
