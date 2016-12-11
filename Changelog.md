@@ -4,6 +4,15 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+33
+====================
+* Nov/27/2016
+* General improves to CPU section
+* General App improves
+* Disable Download section
+* Improves Logs section
+* [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page130#post70044104)
+
 KernelAdiutor-0.9.9.4.+32
 ====================
 * Nov/27/2016
