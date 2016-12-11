@@ -6,7 +6,7 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 KernelAdiutor-0.9.9.4.+33
 ====================
-* Nov/27/2016
+* Dec/11/2016
 * General improves to CPU section
 * General App improves
 * Disable Download section
