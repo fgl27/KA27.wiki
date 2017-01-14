@@ -4,6 +4,15 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+34
+====================
+* Jan/14/2016
+* Buildprop: Fix build.prop editor for good in all ROM's
+* Logs show searched text when saving the result
+* Add a wake locks section (Only visible in Kernel V3.5 or up)
+* General app improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page133#post70555080)
+
 KernelAdiutor-0.9.9.4.+33
 ====================
 * Dec/11/2016
