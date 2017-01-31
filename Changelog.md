@@ -4,6 +4,14 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+35
+====================
+* Jan/31/2016
+*  Allow users to relocate the sections to the opposite side, improves one handed use.
+* General app improves and bugs fixes
+* Publish the app in XDA labs
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page137#post70814627)
+
 KernelAdiutor-0.9.9.4.+34
 ====================
 * Jan/14/2016
