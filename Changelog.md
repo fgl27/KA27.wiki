@@ -6,7 +6,7 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 KernelAdiutor-0.9.9.4.+36
 ====================
-* Feb/04/2016
+* Feb/05/2016
 * Improve CPU section
 * Logs, replace Kernel_Status with Kernel_changes this will never fail.
 * General app improves
