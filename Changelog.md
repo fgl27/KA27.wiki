@@ -4,6 +4,14 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+36
+====================
+* Feb/04/2016
+* Improve CPU section
+* Logs, replace Kernel_Status with Kernel_changes this will never fail.
+* General app improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page138#post70888727)
+
 KernelAdiutor-0.9.9.4.+35
 ====================
 * Jan/31/2016
