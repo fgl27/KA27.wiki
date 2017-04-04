@@ -7,7 +7,7 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 KernelAdiutor-0.9.9.4.+38
 ====================
 * April/04/2017
-* Update app libraries and dependecies
+* Update app libraries and dependencies
 * General app improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page147#post71728157)
 
