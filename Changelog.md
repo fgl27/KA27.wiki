@@ -4,16 +4,23 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+38
+====================
+* April/04/2017
+* Update app libraries and dependecies
+* General app improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page147#post71728157)
+
 KernelAdiutor-0.9.9.4.+37
 ====================
-* Feb/13/2016
+* Feb/13/2017
 * Power and Battery add Battery LED Full charge switch
 * General app improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page140#post71010759)
 
 KernelAdiutor-0.9.9.4.+36
 ====================
-* Feb/05/2016
+* Feb/05/2017
 * Improve CPU section
 * Logs, replace Kernel_Status with Kernel_changes this will never fail.
 * General app improves
@@ -21,7 +28,7 @@ KernelAdiutor-0.9.9.4.+36
 
 KernelAdiutor-0.9.9.4.+35
 ====================
-* Jan/31/2016
+* Jan/31/2017
 *  Allow users to relocate the sections to the opposite side, improves one handed use.
 * General app improves and bugs fixes
 * Publish the app in XDA labs
@@ -29,7 +36,7 @@ KernelAdiutor-0.9.9.4.+35
 
 KernelAdiutor-0.9.9.4.+34
 ====================
-* Jan/14/2016
+* Jan/14/2017
 * Buildprop: Fix build.prop editor for good in all ROM's
 * Logs show searched text when saving the result
 * Add a wake locks section (Only visible in Kernel V3.5 or up)
@@ -143,7 +150,6 @@ KernelAdiutor-0.9.9.4.+23
 * CPU: Add Per core control 
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page105#post68754341) 
 
-===================
 KernelAdiutor-0.9.9.4.+22
 ====================
 * Set/09/2016.
@@ -151,7 +157,6 @@ KernelAdiutor-0.9.9.4.+22
 * Settings: Add Get Prop to debugging option
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page101#post68606392) 
 
-===================
 KernelAdiutor-0.9.9.4.+21
 ====================
 * Set/05/2016.
@@ -160,14 +165,12 @@ KernelAdiutor-0.9.9.4.+21
 * General app performance improves
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page99#post68546587) 
 
-===================
 KernelAdiutor-0.9.9.4.+20
 ====================
 * Ago/20/2016.
 * Wake: dt2w/s2w back to list item selection (list never fail and the switch are failing)
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page95#post68284853) 
 
-===================
 KernelAdiutor-0.9.9.4.+19
 ====================
 * Ago/14/2016.
@@ -176,7 +179,6 @@ KernelAdiutor-0.9.9.4.+19
 * Update dependency.
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page94#post68178664) 
 
-===================
 KernelAdiutor-0.9.9.4.+18
 ====================
 * Ago/11/2016.
@@ -185,14 +187,12 @@ KernelAdiutor-0.9.9.4.+18
 * Fix VersionCode this is my 21° version will up VersionCode from that
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page92#post68141616) 
 
-===================
 KernelAdiutor-0.9.9.4.+17
 ====================
 * Ago/08/2016.
 * Fix adaptive lmk support
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page91#post68103268)
 
-===================
 KernelAdiutor-0.9.9.4.+16
 ====================
 * Jul/24/2016.
@@ -200,7 +200,6 @@ KernelAdiutor-0.9.9.4.+16
 * Switches Improve code to prevent any Switch change from not be detected (must solve any remaining DT2W S2W problem)
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/post68004004)
 
-===================
 KernelAdiutor-0.9.9.4.+15
 ====================
 * Jul/24/2016.
@@ -212,7 +211,6 @@ KernelAdiutor-0.9.9.4.+15
 * Update About section add links to my thread
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page87#post67891160)
 
-===================
 KernelAdiutor-0.9.9.4.+14
 ====================
 * Jul/09/2016.
@@ -221,17 +219,15 @@ KernelAdiutor-0.9.9.4.+14
 * General app improves.
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page85#post67677364)
 
-===================
 KernelAdiutor-0.9.9.4.+13
 ====================
 * Jul/04/2016.
-* Looks: Make all blue butons imagens red and add a wipe image.
+* Looks: Make all blue buttons images red and add a wipe image.
 * CPUHotplugFragment: alphabetized order.
 * Settings: Move Per app toast to the top easy to find.
 * General app functions improves.
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page82#post67606241)
 
-===================
 KernelAdiutor-0.9.9.4.+12
 ====================
 * Jun/25/2016.
@@ -246,7 +242,6 @@ KernelAdiutor-0.9.9.4.+12
 * App improves, add the latest changes of Yoinx KA to prevent NullPointerExeception + general functions improves.
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page82#post67483799)
 
-===================
 KernelAdiutor-0.9.9.4.+11
 ====================
 * Jun/21/2016.
@@ -255,7 +250,6 @@ KernelAdiutor-0.9.9.4.+11
 * App improves, add the latest changes of Yoinx KA to prevent NullPointerExeception + general functions improves.
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page80#post67426689)
 
-===================
 KernelAdiutor-0.9.9.4.+10
 ====================
 * Jun/18/2016.
@@ -269,7 +263,6 @@ KernelAdiutor-0.9.9.4.+10
 * App improves, add the latest changes of Yoinx KA fix's to prevent NullPointerExeception + general functions improves.
 * [XDA-Post](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page79#post67381902)
 
-===================
 KernelAdiutor-0.9.9.4.+9
 ====================
 * Jun/15/2016.
@@ -278,22 +271,19 @@ KernelAdiutor-0.9.9.4.+9
 * CPU_VOLTAGE: Show difference between current and kernel stock voltage
 * General app improves and minor bugs fix.
 
-===================
 KernelAdiutor-0.9.9.4.+8
 ====================
 * Jun/08/2016.
 * Fix Misc/Vibration Strenght
 * Improve Gaming Mode
 
-===================
 KernelAdiutor-0.9.9.4.+7
 ====================
 * May/29/2016.
-* Alphabetize the CPU/GPU Governors, IO schedulers, TCP congestions and Collor profile.
+* Alphabetize the CPU/GPU Governors, IO schedulers, TCP congestion and Color profile.
 * Optimize the app.
 * Profiles: Show profile name in toast message.
 
-===================
 KernelAdiutor-0.9.9.4.+6
 ====================
 * **Do not use this on BHB27 Kernel V128 or lower, today only Lollipop have version 129.**
@@ -302,7 +292,6 @@ KernelAdiutor-0.9.9.4.+6
 * Wake: improve S2W notes...
 * Battery: Add Charging Mode(none, normal and Turbo), Charging Current and Battery health.
 
-===================
 KernelAdiutor-0.9.9.4.+5
 ====================
 * **Do not use this on BHB27 Kernel V128 or lower, today only Lollipop have version 129.**
@@ -317,7 +306,6 @@ KernelAdiutor-0.9.9.4.+5
 * Wake: Add support for yoinx DT2W Time between touches tunable
 * Sound: Add support for headphone left/right values
 
-===================
 KernelAdiutor-0.9.9.4.+4
 ====================
 
@@ -326,13 +314,11 @@ KernelAdiutor-0.9.9.4.+4
 * ScreenProfiles: Remove profile with duplicate values
 * Misc: Add BCL Hotplug enable/disable support (This need kernel support on LL kernel has it, on future update I will add to MM kernel)
 
-===================
 KernelAdiutor-0.9.9.4.+03
 ====================
 
 * Fix app not open on Marshmallow
 
-===================
 KernelAdiutor-0.9.9.4.+02
 ====================
 
@@ -374,32 +360,23 @@ KernelAdiutor-0.9.9.4.+02
 * **About Us** included modification for BHB27-Kernel and version number
 * **Annoyances** Remove rate app and donate popup.
 
-
-
-===================
 KernelAdiutor-0.9.9.4.+01
 ====================
 
 * Included all the changes from main version of Kernel Adiutor 0.9.9.4
 * Dark mode add better looking dark colors
 
-===================
 KernelAdiutor-0.9.9.3.+03
 ====================
-
 * Minor improve to wake gesture to prevent some bugs
 
-===================
 KernelAdiutor-0.9.9.3.+02
 ====================
-
 * Fix cpu input boost freq
 * Add wake gesture vibrator strength
 
-===================
 KernelAdiutor-0.9.9.3.+01
 ====================
-
 * intelliplug: profile_summary Fix the parentheses indicates the amount of cores
 * misc: Fix Broken Fsync Toggle
 * Fix wake features that cause bug, remove T2W and sleep option
