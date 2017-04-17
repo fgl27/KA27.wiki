@@ -7,7 +7,7 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 KernelAdiutor-0.9.9.4.+39
 ====================
 * April/04/2017
-* Ad extra wake lock options
+* Add extra wake lock options
 * Improve props editor
 * General app improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page149#post71904863)
