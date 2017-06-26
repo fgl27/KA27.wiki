@@ -4,6 +4,14 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-0.9.9.4.+42
+====================
+* June/16/2017
+* Battery: Add Full BCL control, to help on situations when the device power down do to high load and low voltage. *(Only fully work on latest kernel version, old kernel can see but not really change a thing) **(To the featuring really work on devices that may have a bad battery will need some fine tune of the featuring by the user)
+* FreqTable: Add Wakeup source listing, to read from the kernel log the possible drivers or service that may be keeping the kernel from deep sleep
+* General improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page155#post72811068)
+
 KernelAdiutor-0.9.9.4.+41
 ====================
 * June/17/2017
