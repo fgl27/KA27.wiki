@@ -6,7 +6,7 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 KernelAdiutor-0.9.9.4.+42
 ====================
-* June/16/2017
+* June/26/2017
 * Battery: Add Full BCL control, to help on situations when the device power down do to high load and low voltage. *(Only fully work on latest kernel version, old kernel can see but not really change a thing) **(To the featuring really work on devices that may have a bad battery will need some fine tune of the featuring by the user)
 * FreqTable: Add Wakeup source listing, to read from the kernel log the possible drivers or service that may be keeping the kernel from deep sleep
 * General improves
