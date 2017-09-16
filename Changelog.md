@@ -4,12 +4,18 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-Quark.47
+====================
+* September/16/2017
+* Add a Ram control section
+* General app improves and bug fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page166#post73818626)
+
 KernelAdiutor-Quark.46
 ====================
 * September/11/2017
 * General app improves and bug fixes
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page164#post73757758)
-
 
 KernelAdiutor-Quark.45
 ====================
