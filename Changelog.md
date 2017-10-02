@@ -4,6 +4,15 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-Quark.48
+====================
+* October/02/2017
+* Add KA tile to quick settings, just to open the app hold to go to app info (Nougat only)
+* Add CPU info tile to quick settings, to open the CPU info overlay (Nougat only and this CPU overlay featuring is only available in some custom ROM, the tile will say if there is support)
+* Prevent the app from open it self more then once (it was be open over and over on the top of it self when click on the launcher icon)
+* General app improves and bug fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page166#post74013897)
+
 KernelAdiutor-Quark.47
 ====================
 * September/16/2017
