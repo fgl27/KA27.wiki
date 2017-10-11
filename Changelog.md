@@ -4,6 +4,17 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-Quark.50
+====================
+* October/11/2017
+* Misc: Add Moto Predictive Touch Driver enabler/disable
+* Virtual Memory: Z-RAM update to identify when the driver is mounted as a swap partition and prevent changes, as changes to mounted swap make it stop work
+* Virtual Memory: Z-RAM add complete live status report
+* RAM: Add Total size / free / % of RAM
+* LMK: Update recommended defaults
+* General app improves and bug fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page167#post74121197)
+
 KernelAdiutor-Quark.49
 ====================
 * October/04/2017
