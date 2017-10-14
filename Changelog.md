@@ -4,6 +4,13 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-Quark.51
+====================
+* October/14/2017
+* Virtual Memory: Z-RAM correct Disksize round calculations
+* General app improves for performance and bug fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page167#post74156727)
+
 KernelAdiutor-Quark.50
 ====================
 * October/11/2017
