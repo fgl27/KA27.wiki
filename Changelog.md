@@ -4,6 +4,13 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-Quark.52
+====================
+* October/24/2017
+* Add a lmk counter (only avaleible in kernel V7.5)
+* General app improves for performance and bug fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page169#post74278377)
+
 KernelAdiutor-Quark.51
 ====================
 * October/14/2017
