@@ -4,6 +4,14 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-Quark.54
+====================
+* November/04/2017
+* Wakelock: Add a wakelock kernel debug tool (dependes on latest kernel V7.8)
+* Wakelock: Add option to disable any kernel wakelock by name (dependes on latest kernel V7.8)
+* General app improves for performance and bug fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page172#post74405159)
+
 KernelAdiutor-Quark.53
 ====================
 * November/02/2017
