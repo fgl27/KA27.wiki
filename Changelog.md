@@ -7,6 +7,13 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 KernelAdiutor-Quark.55
 ====================
 * November/07/2017
+* Profile: Prevent per app crash
+* General app improves for performance and bug fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page174#post74439101)
+
+KernelAdiutor-Quark.55
+====================
+* November/07/2017
 * Profile: Fix the default option of per app settings
 * Wakelock: Center all wakelock list on wakelock tab + improve list looks
 * Prevent crashes from CPU tab again (not something I can test as the problem is not related to any OS I have tested the app on)
