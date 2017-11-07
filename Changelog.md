@@ -4,7 +4,7 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
-KernelAdiutor-Quark.55
+KernelAdiutor-Quark.56
 ====================
 * November/07/2017
 * Profile: Prevent per app crash
