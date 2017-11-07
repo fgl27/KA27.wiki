@@ -4,6 +4,14 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-Quark.55
+====================
+* November/07/2017
+* Wakelock: Center all wakelock list on wakelock tab + improve list looks
+* Prevent crashes from CPU tab again (not something I can test as the problem is not related to any OS I have tested the app on)
+* General app improves for performance and bug fixes
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page174#post74435532)
+
 KernelAdiutor-Quark.54
 ====================
 * November/04/2017
