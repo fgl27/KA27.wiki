@@ -7,6 +7,7 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 KernelAdiutor-Quark.55
 ====================
 * November/07/2017
+* Profile: Fix default option per app settings
 * Wakelock: Center all wakelock list on wakelock tab + improve list looks
 * Prevent crashes from CPU tab again (not something I can test as the problem is not related to any OS I have tested the app on)
 * General app improves for performance and bug fixes
