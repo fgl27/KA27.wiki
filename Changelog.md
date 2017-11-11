@@ -8,7 +8,7 @@ KernelAdiutor-Quark.57
 ====================
 * November/11/2017
 * Wakelock: Center all wakelock list on to one single list and make the result more complete
-* Prevent crashes from CPU tab on Marshmallow (not something I can test as the problem is not related to any OS I have tested the app on)
+* Prevent crashes from CPU tab on Marshmallow
 * Update KSM tab to suporte latest update of the kernel
 * General app improves for performance and bug fixes
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page175#post74479301)
