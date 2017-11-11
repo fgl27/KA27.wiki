@@ -7,7 +7,7 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 KernelAdiutor-Quark.57
 ====================
 * November/11/2017
-* Wakelock: Center all wakelock list one list and make the result more complete
+* Wakelock: Center all wakelock list on to one single list and make the result more complete
 * Prevent crashes from CPU tab on Marshmallow (not something I can test as the problem is not related to any OS I have tested the app on)
 * Update KSM tab to suporte latest update of the kernel
 * General app improves for performance and bug fixes
