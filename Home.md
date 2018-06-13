@@ -8,4 +8,4 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 ![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
-![logo](https://dl.dropboxusercontent.com/u/281742759/kernel/bk.png)
+![logo](https://github.com/bhb27/scripts/blob/master/etc/images/bk.png?raw=true)
