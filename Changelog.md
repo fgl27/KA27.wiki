@@ -4,6 +4,13 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-Quark.69
+====================
+* Jully/26/2018
+* Change how to set GPU frequencies to prevent services from overwriting it
+* General app improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page191#post77173732)
+
 KernelAdiutor-Quark.68
 ====================
 * Jully/22/2018
