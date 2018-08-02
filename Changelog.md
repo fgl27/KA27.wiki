@@ -4,29 +4,37 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 
 [Kernel Source](https://github.com/bhb27/BHB27Kernel)![Screenshot](https://raw.githubusercontent.com/bhb27/KA27/master/screenshots/screenshot.png)
 
+KernelAdiutor-Quark.70
+====================
+* August/02/2018
+* Add a Selinux and HBM tile
+* Re add control over zram size
+* General app improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page192#post77234432)
+
 KernelAdiutor-Quark.69
 ====================
-* Jully/26/2018
+* July/26/2018
 * Change how to set GPU frequencies to prevent services from overwriting it
 * General app improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page191#post77173732)
 
 KernelAdiutor-Quark.68
 ====================
-* Jully/22/2018
+* July/22/2018
 * Improve RAM section
 * General app improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page190#post77138587)
 
 KernelAdiutor-Quark.67
 ====================
-* Jully/20/2018
+* July/20/2018
 * General app improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page190#post77123579)
 
 KernelAdiutor-Quark.66
 ====================
-* Jully/09/2018
+* July/09/2018
 * Tiles prevent crashes and improve looks
 * General app improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page189#post77029753)
