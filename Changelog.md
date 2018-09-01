@@ -7,7 +7,7 @@ Mod version of original  [Grarak/KernelAdiutor](https://github.com/Grarak/Kernel
 KernelAdiutor-Quark.74
 ====================
 * September/01/2018
-* General looks and performance improves
+* General performance improves and bug fixes
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page192#post77501887)
 
 KernelAdiutor-Quark.73
